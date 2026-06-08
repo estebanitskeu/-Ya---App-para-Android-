@@ -1,0 +1,6 @@
+{
+  "name": "¿Ya?",
+  "description": "Un gestor de tareas extremadamente insistente que combate la procrastinación mediante recordatorios persistentes, estadísticas detalladas y un widget interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
